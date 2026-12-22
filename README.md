@@ -1,3 +1,7 @@
+# أرشيف قالب عام — لا مادة مشروع ولا تشغيل
+
+> حسم 22 ديسمبر 2026: هذا قالب Cloudflare الرسمي text-to-image حرفيًا، بلا أي مادة من مشروع الكتاب، خامل منذ 2 يونيو 2025. مصيره الأرشفة في واجهة GitHub بيد المؤلف (لا أداة أرشفة في الموصل)، وعامل Cloudflare المنشور باسمه على نطاقه العام يزال فلا يستهلك حصة Workers AI المجانية. القالب قابل إعادة الإنشاء من مصدره الرسمي أدناه عند الحاجة.
+
 # Text To Image App
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/text-to-image-template)
